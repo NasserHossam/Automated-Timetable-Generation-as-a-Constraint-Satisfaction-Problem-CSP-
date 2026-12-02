@@ -72,7 +72,7 @@ bash -> python gui.py
 
 # Requirements
 * Before running the system, install dependencies:
-bash -> pip install pandas reportlab
+bash -> pip install -r requirements.txt
 * (Optionally, for GUI support, ensure Tkinter is installed — usually included with Python distributions.)
 # Example Workflow
 bash
